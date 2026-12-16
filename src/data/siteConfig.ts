@@ -7,7 +7,7 @@ export const siteConfig = {
       "Quality fresh chicken, mutton and farm-fresh eggs for everyday kitchens.",
   },
   whatsapp: {
-    number: "+917096313892", // Replace with actual WhatsApp business number
+    number: "+916359325072",
     defaultMessage: "Hello MeatFreshh! I want to order your products.",
   },
   seo: {

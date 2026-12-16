@@ -45,10 +45,11 @@ export default function AboutSection() {
               </p>
               <div className="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-charcoal/10">
                 <div className="flex flex-col items-start">
-                  <div className="font-heading text-xl font-extrabold tracking-tight leading-none mb-1">
-                    <span className="text-[#a04a52]">Meat</span>
-                    <span className="text-[#75836C]">Freshh</span>
-                  </div>
+                  <img
+                    src="/images/meatfreshh-logo.png"
+                    alt="MeatFreshh"
+                    className="h-9 sm:h-10 w-auto object-contain mb-1.5"
+                  />
                   <div className="flex items-center gap-1.5 pl-0.5">
                     <span className="text-xs font-semibold text-charcoal/50 lowercase">by</span>
                     <img

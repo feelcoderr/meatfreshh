@@ -74,11 +74,14 @@ export default function Footer({ onSelectCategory }: FooterProps) {
                 e.preventDefault();
                 handleNavClick('#home');
               }}
-              className="block mb-4 group cursor-pointer"
+              className="inline-flex flex-col items-start mb-4 group cursor-pointer"
             >
-              <div className="font-heading text-2xl font-extrabold tracking-tight leading-none mb-2">
-                <span className="text-[#a04a52]">Meat</span>
-                <span className="text-[#75836C]">Freshh</span>
+              <div className="bg-white rounded-xl px-3 py-1.5 inline-flex items-center shadow-sm mb-2.5 group-hover:shadow-md transition-shadow">
+                <img
+                  src="/images/meatfreshh-logo.png"
+                  alt="MeatFreshh"
+                  className="h-9 w-auto object-contain"
+                />
               </div>
               <div className="flex items-center gap-1.5">
                 <span className="text-xs font-semibold text-ivory/60 lowercase">by</span>

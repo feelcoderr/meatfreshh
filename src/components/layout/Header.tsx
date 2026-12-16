@@ -81,29 +81,17 @@ export default function Header({
           {/* Logo */}
           <a
             href="#home"
-            className="flex flex-col items-start group cursor-pointer select-none py-1"
+            className="flex items-center group cursor-pointer select-none py-1"
             onClick={(e) => {
               e.preventDefault();
               handleNavClick("#home");
             }}
           >
-            {/* Big text of Meat(#a04a52)Freshh(#75836C) */}
-            <div className="font-heading text-2xl sm:text-3xl font-extrabold tracking-tight leading-none group-hover:opacity-95 transition-opacity">
-              <span className="text-[#a04a52]">Meat</span>
-              <span className="text-[#75836C]">Freshh</span>
-            </div>
-
-            {/* Under: by (logo image of seafreshh) 
-            <div className="flex items-center gap-1.5 mt-0.5 sm:mt-1 pl-0.5">
-              <span className="text-[10px] sm:text-xs font-semibold text-charcoal/60 tracking-wider lowercase">
-                by
-              </span>
-              <img
-                src="/images/seafreshh-logo-cropped.png"
-                alt="SeaFreshh"
-                className="h-3.5 sm:h-4 w-auto object-contain transition-transform group-hover:scale-105"
-              />
-            </div>*/}
+            <img
+              src="/images/meatfreshh-logo.png"
+              alt="MeatFreshh"
+              className="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]"
+            />
           </a>
 
           {/* Desktop Nav */}
