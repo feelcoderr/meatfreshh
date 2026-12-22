@@ -43,7 +43,7 @@ export default function CategorySection({ onSelectCategory }: CategorySectionPro
           >
             <div className="aspect-[4/3] sm:aspect-[4/3] relative overflow-hidden bg-ivory">
               <img
-                src={encodeURI("/images/products/Fresh Chicken Curry Cut.jfif")}
+                src="/images/products/studio/chicken-curry-cut.jpg"
                 alt="Fresh Chicken Cuts"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 onError={(e) => {
@@ -88,7 +88,7 @@ export default function CategorySection({ onSelectCategory }: CategorySectionPro
           >
             <div className="aspect-[4/3] sm:aspect-[4/3] relative overflow-hidden bg-ivory">
               <img
-                src={encodeURI("/images/products/Fresh-mutton.jfif")}
+                src="/images/products/studio/mutton-curry-cut.jpg"
                 alt="Fresh Goat Mutton Cuts"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 onError={(e) => {
@@ -133,7 +133,7 @@ export default function CategorySection({ onSelectCategory }: CategorySectionPro
           >
             <div className="aspect-[4/3] sm:aspect-[4/3] relative overflow-hidden bg-ivory">
               <img
-                src={encodeURI("/images/products/Fresh Eggs.jfif")}
+                src="/images/products/studio/fresh-white-eggs.jpg"
                 alt="Fresh Eggs Collection"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 onError={(e) => {

@@ -12,7 +12,7 @@ export const activeProducts: Product[] = [
       'Fresh chicken cut into convenient pieces with a mix of leg, breast and wings. Suitable for everyday chicken curry, gravy, handi and home-style cooking.',
     cutType: 'Bone-in, Skinless, Small Pieces',
     specifications: ['Bone-in', 'Skinless', 'Small pieces'],
-    image: '/images/products/Fresh Chicken Curry Cut.jfif',
+    image: '/images/products/studio/chicken-curry-cut.jpg',
     badges: ['Popular Choice'],
     variants: [
       { sku: 'MF-CHK-CC-500', weight: '500 g', price: null, available: true },
@@ -32,7 +32,7 @@ export const activeProducts: Product[] = [
       'Fresh chicken breast fillets, carefully trimmed and prepared for grilling, pan cooking, sandwiches, salads and high-protein meals.',
     cutType: 'Boneless, Lean Cut',
     specifications: ['Boneless', 'Lean cut'],
-    image: '/images/products/Chicken Breast Boneless.jfif',
+    image: '/images/products/studio/chicken-breast-boneless.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-BR-250', weight: '250 g', price: null, available: true },
@@ -52,7 +52,7 @@ export const activeProducts: Product[] = [
       'Fresh boneless chicken cut into convenient bite-sized cubes. Ideal for chicken curry, biryani, stir-fry, tikka and other everyday recipes.',
     cutType: 'Boneless, Diced Portions',
     specifications: ['Boneless', 'Diced portions'],
-    image: '/images/products/Chicken Boneless Cubes.jfif',
+    image: '/images/products/studio/chicken-boneless-cubes.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-BC-250', weight: '250 g', price: null, available: true },
@@ -72,7 +72,7 @@ export const activeProducts: Product[] = [
       'Boneless chicken thigh portions with a naturally richer texture. Great for kebabs, grilling, tandoori preparations, curries and pan-fried dishes.',
     cutType: 'Boneless Thigh Portions',
     specifications: ['Boneless', 'Thigh portions'],
-    image: '/images/products/Chicken Thigh Boneless.jfif',
+    image: '/images/products/studio/chicken-thigh-boneless.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-TH-250', weight: '250 g', price: null, available: true },
@@ -92,7 +92,7 @@ export const activeProducts: Product[] = [
       'Fresh chicken drumsticks with convenient portions. Perfect for tandoori, frying, grilling and oven or air-fryer recipes.',
     cutType: 'Bone-in, Whole Leg Pieces',
     specifications: ['Bone-in', 'Whole leg pieces'],
-    image: '/images/products/Chicken Drumsticks.jfif',
+    image: '/images/products/studio/chicken-drumsticks.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-DR-4', weight: '4 Pieces', price: null, available: true },
@@ -112,7 +112,7 @@ export const activeProducts: Product[] = [
       'Fresh chicken wings suitable for spicy fried wings, peri-peri preparations, grilling and party snacks.',
     cutType: 'Bone-in Wing Portions',
     specifications: ['Bone-in', 'Wing portions'],
-    image: '/images/products/Chicken Wings.jfif',
+    image: '/images/products/studio/chicken-wings.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-WG-250', weight: '250 g', price: null, available: true },
@@ -132,7 +132,7 @@ export const activeProducts: Product[] = [
       'Chicken wings specially trimmed into lollipop-shaped portions. Ideal for fried and Indo-Chinese preparations.',
     cutType: 'Specially Trimmed Bone-in Portions',
     specifications: ['Specially trimmed', 'Bone-in portions'],
-    image: '/images/products/Chicken Lollipop.jfif',
+    image: '/images/products/studio/chicken-lollipop.jpg',
     badges: ['New Arrival'],
     variants: [
       { sku: 'MF-CHK-LO-250', weight: '250 g', price: null, available: true },
@@ -152,7 +152,7 @@ export const activeProducts: Product[] = [
       'Fresh minced chicken prepared for kheema masala, kebabs, stuffing, patties and other recipes.',
     cutType: 'Minced',
     specifications: ['Minced chicken'],
-    image: '/images/products/Chicken Kheema.jfif',
+    image: '/images/products/studio/chicken-kheema.jpg',
     badges: [],
     variants: [
       { sku: 'MF-CHK-KH-250', weight: '250 g', price: null, available: true },
@@ -174,7 +174,7 @@ export const activeProducts: Product[] = [
       'Quality goat mutton cut into convenient cooking portions, suitable for traditional mutton curry, gravy, handi and pressure-cooked recipes.',
     cutType: 'Goat Meat, Bone-in',
     specifications: ['Goat meat', 'Bone-in'],
-    image: '/images/products/Fresh Mutton Curry Cut.jfif',
+    image: '/images/products/studio/mutton-curry-cut.jpg',
     badges: ['Popular Choice'],
     variants: [
       { sku: 'MF-MUT-CC-500', weight: '500 g', price: null, available: true },
@@ -194,7 +194,7 @@ export const activeProducts: Product[] = [
       'Carefully prepared boneless goat meat portions, suitable for mutton curry, kebabs, biryani, grilling and other rich meat preparations.',
     cutType: 'Goat Meat, Boneless Cubes',
     specifications: ['Goat meat', 'Boneless cubes'],
-    image: '/images/products/Mutton Boneless.jfif',
+    image: '/images/products/studio/mutton-boneless.jpg',
     badges: [],
     variants: [
       { sku: 'MF-MUT-BO-250', weight: '250 g', price: null, available: true },
@@ -214,7 +214,7 @@ export const activeProducts: Product[] = [
       'Freshly minced goat meat prepared for kheema masala, stuffed parathas, kebabs and traditional home recipes.',
     cutType: 'Minced Goat Meat',
     specifications: ['Goat meat', 'Minced'],
-    image: '/images/products/Mutton Kheema.jfif',
+    image: '/images/products/studio/mutton-kheema.jpg',
     badges: [],
     variants: [
       { sku: 'MF-MUT-KH-250', weight: '250 g', price: null, available: true },
@@ -234,7 +234,7 @@ export const activeProducts: Product[] = [
       'Mutton cut into larger portions for biryani and slow-cooked rice dishes, allowing the meat to cook evenly and develop rich flavour.',
     cutType: 'Goat Meat, Bone-in, Larger Pieces',
     specifications: ['Goat meat', 'Bone-in', 'Larger pieces'],
-    image: '/images/products/Mutton Biryani Cut.jfif',
+    image: '/images/products/studio/mutton-biryani-cut.jpg',
     badges: [],
     variants: [
       { sku: 'MF-MUT-BR-500', weight: '500 g', price: null, available: true },
@@ -254,7 +254,7 @@ export const activeProducts: Product[] = [
       'Mutton rib chops with a combination of meat and bone, suited to grilling, frying, pan-searing and special meals.',
     cutType: 'Goat Meat, Rib and Chop Cuts',
     specifications: ['Goat meat', 'Rib and chop cuts'],
-    image: '/images/products/Mutton Chops.jpg',
+    image: '/images/products/studio/mutton-chops.jpg',
     badges: [],
     variants: [
       { sku: 'MF-MUT-CH-250', weight: '250 g', price: null, available: true },
@@ -276,7 +276,7 @@ export const activeProducts: Product[] = [
       'Everyday fresh white eggs, suitable for breakfast, cooking, baking and a variety of household recipes.',
     cutType: 'Fresh White Table Eggs',
     specifications: ['Fresh daily', 'Carefully graded', 'Table eggs'],
-    image: '/images/products/Fresh White Eggs.jfif',
+    image: '/images/products/studio/fresh-white-eggs.jpg',
     badges: ['Popular Choice'],
     variants: [
       { sku: 'MF-EGG-WH-6', weight: '6 Eggs', price: null, available: true },
@@ -297,7 +297,7 @@ export const activeProducts: Product[] = [
       'Fresh brown eggs for everyday meals, breakfast preparations and home cooking.',
     cutType: 'Farm Fresh Brown Eggs',
     specifications: ['Natural brown shell', 'Farm fresh', 'Clean sorted'],
-    image: '/images/products/Fresh Brown Eggs.jfif',
+    image: '/images/products/studio/fresh-brown-eggs.jpg',
     badges: [],
     variants: [
       { sku: 'MF-EGG-BR-6', weight: '6 Eggs', price: null, available: true },
@@ -317,7 +317,7 @@ export const activeProducts: Product[] = [
       'A premium egg selection for customers looking for an additional choice in their everyday egg shopping.',
     cutType: 'Specially Selected Eggs',
     specifications: ['Specially selected', 'Strictly inspected'],
-    image: '/images/products/Premium Eggs.jfif',
+    image: '/images/products/studio/premium-eggs.jpg',
     badges: [],
     variants: [
       { sku: 'MF-EGG-PR-6', weight: '6 Eggs', price: null, available: true },
@@ -337,7 +337,7 @@ export const activeProducts: Product[] = [
       'A convenient family-sized egg pack designed for households that regularly use eggs in their everyday cooking.',
     cutType: '30-Egg Value Pack',
     specifications: ['30-Egg tray', 'Value pack', 'Safe secure packaging'],
-    image: '/images/products/Family Egg Pack.jfif',
+    image: '/images/products/studio/family-egg-pack.jpg',
     badges: ['Value Pack'],
     variants: [
       { sku: 'MF-EGG-FP-30', weight: '30 Eggs', price: null, available: true },
